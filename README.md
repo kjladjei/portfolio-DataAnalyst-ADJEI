@@ -50,10 +50,10 @@
 * **Description** : Réalisation d'un projet d'analyse complet validant mes compétences acquises chez DataScientest/Liora. 
 * **Objectif** : Analyse exploratoire de données (EDA), nettoyage avancé et modélisation pour extraire des enseignements stratégiques.
 
-### 🛒 [Segmentation Client RFM & K-Means Clustering](./Segmentation_Client_RFM)
-* **Objectif :** Segmenter une base de données clients pour optimiser les stratégies marketing.
-* **Technos :** Python (Pandas, Scikit-Learn, Seaborn).
-* **Résultat :** Identification de 4 segments stratégiques (Champions, Clients à risque, etc.).
+### [Analyse client : des transactions brutes à la segmentation RFM](https://github.com/kjladjei/customer-analytics-rfm-segmentation)
+Nettoyage de données transactionnelles (*Online Retail*), exploration de la base clients, calcul des indicateurs RFM (Récence, Fréquence, Montant) et segmentation par K-means en Python, avec analyse des biais et des limites méthodologiques.
+- **Outils :** Python, Pandas, Matplotlib, Scikit-learn
+- **Lien du projet :** [Voir le dépôt et les résultats](https://github.com/kjladjei/customer-analytics-rfm-segmentation)
 
 ---
 
