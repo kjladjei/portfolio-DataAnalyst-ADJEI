@@ -58,7 +58,6 @@
 
 ### 📈 [Projet Fil Rouge - Data Analyst](https://github.com/kjladjei)
 
-> **Technologies** : Python, Pandas, Matplotlib, Scikit learn, Business Intelligence, SQL
 
 * **Description** : Réalisation d'un projet d'analyse complet validant mes compétences acquises chez DataScientest/Liora. 
 * **Objectif** : Analyse exploratoire de données (EDA), nettoyage avancé et modélisation pour extraire des enseignements stratégiques.
