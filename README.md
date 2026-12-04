@@ -56,7 +56,7 @@
 
 ## 🚀 Mes Projets Phares
 
-### 📈 [Projet Fil Rouge - Data Analyst](https://github.com/kjladjei)
+### [Projet Fil Rouge - Data Analyst](https://github.com/kjladjei)
 
 
 * **Description** : Réalisation d'un projet d'analyse complet validant mes compétences acquises chez DataScientest/Liora. 
