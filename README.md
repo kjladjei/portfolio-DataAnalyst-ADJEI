@@ -3,6 +3,8 @@
 # Koudjo Jean-Louis ADJEI 👋
 ### Data Analyst | Économie • Économétrie • Statistiques • Python • SQL • Power BI
 
+| <img src="photo_id.jpg" width="190" style="border-radius: 50%; border: 4px solid #0077B5; min-width: 190px;" alt="Koudjo Jean-Louis ADJEI" /> |
+
 | 💡 À propos de moi | |
 | :--- | :---: |
 | Passionné par la valorisation de la donnée et fort d'un double cursus en ingénierie économique et en Data Analysis, j'aide les entreprises à transformer leurs données brutes en indicateurs stratégiques exploitables. J'allie rigueur d'analyse quantitative et compétences techniques pour construire des solutions d'aide à la décision efficaces. Les postes que je cherche:
@@ -13,7 +15,7 @@
     • Responsable de veille stratégique
     • Analyste économique et financière 
     • Chargé d'études (accompagnement, financement) ESS
-| <img src="photo_id.jpg" width="190" style="border-radius: 50%; border: 4px solid #0077B5; min-width: 190px;" alt="Koudjo Jean-Louis ADJEI" /> |
+
 
 ---
 
