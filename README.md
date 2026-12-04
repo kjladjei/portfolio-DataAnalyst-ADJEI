@@ -94,12 +94,6 @@ Je suis actuellement à la recherche de stage de fin de formation
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kjladjei)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:koudjojeanlouis@gmail.com)
 
----
-<p align="center">
-  <i>"Donner du sens aux données pour éclairer les décisions de demain."</i>
-</p>
-
----
 <p align="center">
   <i>"Donner du sens aux données pour éclairer les décisions de demain."</i><br>
   
