@@ -1,11 +1,19 @@
 
 
 # Koudjo Jean-Louis ADJEI 👋
-### Data Analyst | Économétrie • Statistiques • Python • SQL • Power BI
+### Data Analyst | Économie • Économétrie • Statistiques • Python • SQL • Power BI
 
 | 💡 À propos de moi | |
 | :--- | :---: |
-| Passionné par la valorisation de la donnée et fort d'un double cursus en ingénierie économique et en Data Analysis, j'aide les entreprises à transformer leurs données brutes en indicateurs stratégiques exploitables. J'allie rigueur d'analyse quantitative et compétences techniques pour construire des solutions d'aide à la décision efficaces. | <img src="photo_id.jpg" width="190" style="border-radius: 50%; border: 4px solid #0077B5; min-width: 190px;" alt="Koudjo Jean-Louis ADJEI" /> |
+| Passionné par la valorisation de la donnée et fort d'un double cursus en ingénierie économique et en Data Analysis, j'aide les entreprises à transformer leurs données brutes en indicateurs stratégiques exploitables. J'allie rigueur d'analyse quantitative et compétences techniques pour construire des solutions d'aide à la décision efficaces. Les postes que je cherche:
+    • Data analyst
+    • Consultant en stratégie économique
+    • Responsable d’études économiques, statistiques et sectorielles
+    • Chargé de mission développement économique
+    • Responsable de veille stratégique
+    • Analyste économique et financière 
+    • Chargé d'études (accompagnement, financement) ESS
+| <img src="photo_id.jpg" width="190" style="border-radius: 50%; border: 4px solid #0077B5; min-width: 190px;" alt="Koudjo Jean-Louis ADJEI" /> |
 
 ---
 
@@ -61,6 +69,7 @@ Nettoyage de données transactionnelles (*Online Retail*), exploration de la bas
 
 * 🎓 **Master 1 Ingénierie Économique et Analyse de Données** – Université de Besançon
 * 🎓 **Formation Data Analyst** – DataScientest
+* 🎓 **Master 2 Stratégies Économiques Numériques et Données (SEND)** – CNAM Paris
 
 ---
 
@@ -74,7 +83,7 @@ Nettoyage de données transactionnelles (*Online Retail*), exploration de la bas
 
 ## 📫 Me contacter
 
-Je suis à la recherche d'opportunités professionnelles me permettant de mettre à profit mes compétences analytiques sur des projets stimulants.
+Je suis actuellement à la recherche de stage de fin de formation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/koudjo-adjei-data/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kjladjei)
@@ -88,5 +97,6 @@ Je suis à la recherche d'opportunités professionnelles me permettant de mettre
 ---
 <p align="center">
   <i>"Donner du sens aux données pour éclairer les décisions de demain."</i><br>
+  
   <i>"La vraie valeur de la donnée se trouve au-delà de ce que l'on sait déjà. Explorer de nouveaux modèles et sortir de sa zone de confort est la clé des plus grands insights."</i>
 </p>
