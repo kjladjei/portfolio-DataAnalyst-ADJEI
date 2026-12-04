@@ -7,14 +7,15 @@
 
 | 💡 À propos de moi | |
 | :--- | :---: |
-| Passionné par la valorisation de la donnée et fort d'un double cursus en ingénierie économique et en Data Analysis, j'aide les entreprises à transformer leurs données brutes en indicateurs stratégiques exploitables. J'allie rigueur d'analyse quantitative et compétences techniques pour construire des solutions d'aide à la décision efficaces. Les postes que je cherche:
+| Passionné par la valorisation de la donnée et fort d'un double cursus en ingénierie économique et en Data Analysis, j'aide les entreprises à transformer leurs données brutes en indicateurs stratégiques exploitables. J'allie rigueur d'analyse quantitative et compétences techniques pour construire des solutions d'aide à la décision efficaces. 
+    Les postes que je cherche:
     • Data analyst
     • Consultant en stratégie économique
     • Responsable d’études économiques, statistiques et sectorielles
     • Chargé de mission développement économique
     • Responsable de veille stratégique
     • Analyste économique et financière 
-    • Chargé d'études (accompagnement, financement) ESS
+    • Chargé d'études (accompagnement, financement) ESS TPE
 
 
 ---
