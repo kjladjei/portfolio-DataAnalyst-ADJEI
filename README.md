@@ -59,7 +59,9 @@
 ### [[Projet Fil Rouge - Data Analyst](https://github.com/kjladjei/data-job-kaggle-2020/tree/master)]
 
 
-* **Description** : Réalisation d'un projet d'analyse complet validant mes compétences acquises chez DataScientest/Liora. 
+* **Description** : Réalisation d'un projet d'analyse complet validant mes compétences acquises chez DataScientest/Liora.
+* Projet d’analyse des pratiques et outils déclarés par cinq métiers de la data dans l’enquête Kaggle 2020.
+* Le dépôt contient un parcours reproductible, des notebooks pédagogiques et une application Streamlit de découverte et de recommandation exploratoire. 
 * **Objectif** : Analyse exploratoire de données (EDA), nettoyage avancé et modélisation pour extraire des enseignements stratégiques.
 
 ### [Analyse client : des transactions brutes à la segmentation RFM](https://github.com/kjladjei/customer-analytics-rfm-segmentation)
@@ -94,7 +96,7 @@ Je suis actuellement à la recherche de stage de fin de formation
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:koudjojeanlouis@gmail.com)
 
 <p align="center">
-  <i>"Donner du sens aux données pour éclairer les décisions de demain."</i><br>
+  <i>"Donnez du sens aux données pour éclairer les décisions de demain."</i><br>
   
   <i>"La vraie valeur de la donnée se trouve au-delà de ce que l'on sait déjà. Explorer de nouveaux modèles et sortir de sa zone de confort est la clé des plus grands insights."</i>
 </p>
