@@ -26,10 +26,10 @@
 
 ## 🎯 Ce que je fais
 
-* 🧹 **Analyse & Nettoyage** : Traitement, structuration et préparation de grands volumes de données.
-* 📈 **Modélisation & Statistiques** : Application de modèles économétriques et analyses exploratoires (EDA).
-* 🖥️ **Visualisation & BI** : Conception de tableaux de bord interactifs pour le pilotage d'activité.
-* 💡 **Recommandations Stratégiques** : Traduction des données techniques en insights clairs et actions concrètes.
+* **Analyse & Nettoyage** : Traitement, structuration et préparation de grands volumes de données.
+* **Modélisation & Statistiques** : Application de modèles économétriques et analyses exploratoires (EDA).
+* **Visualisation & BI** : Conception de tableaux de bord interactifs pour le pilotage d'activité.
+* **Recommandations Stratégiques** : Traduction des données techniques en insights clairs et actions concrètes.
 
 ---
 
